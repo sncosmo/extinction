@@ -30,7 +30,7 @@ jobs:
         # builds in it pass, so a failure loses every wheel of that container,
         # and a manylinux failure also stops the musllinux builds.
         continue-on-error: true
-        uses: pypa/cibuildwheel@f9b966cfadf4109556cadc5bb39ddb72d0ce664e # v4.3.5
+        uses: pypa/cibuildwheel@c00fd09edf27d24e38c7ca523f71e198115bee93 # v4.4.0
         with:
           # The build[uv] frontend of cibuildwheel needs uv on Windows and macOS.
           extras: uv
@@ -51,7 +51,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: false
 
